@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Search App</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Image Search App</h1>
+        <div class="header-controls">
+            <button id="history-toggle" aria-label="Toggle history">
+                <span class="icon">🕒</span>
+            </button>
+            <button id="favorites-toggle" aria-label="Toggle favorites">
+                <span class="icon">❤️</span>
+                <span id="favorites-count" class="badge">0</span>
+            </button>
+            <button id="theme-toggle" aria-label="Toggle theme">
+                <span class="icon sun-icon">☀️</span>
+                <span class="icon moon-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+    <form id="search-form">
+        <input type="text" id="search-input" placeholder="Search for images..." />
+        <button type="submit" id="search-button">Search</button>
+    </form>
+    <!-- Keyword Chips -->
+    <div class="keyword-chips" id="keyword-chips">
+        <button class="chip" data-keyword="nature">🌿 Nature</button>
+        <button class="chip" data-keyword="animal">🐾 Animal</button>
+        <button class="chip" data-keyword="travel">✈️ Travel</button>
+        <button class="chip" data-keyword="architecture">🏛️ Architecture</button>
+        <button class="chip" data-keyword="food">🍕 Food</button>
+        <button class="chip" data-keyword="technology">💻 Technology</button>
+        <button class="chip" data-keyword="ocean">🌊 Ocean</button>
+        <button class="chip" data-keyword="space">🚀 Space</button>
+        <button class="chip" data-keyword="fashion">👗 Fashion</button>
+        <button class="chip" data-keyword="cars">🚗 Cars</button>
+    </div>
+
+    <div class="search-results" id="search-results"></div>
+    <button id="show-more-button">Show More</button>
+
+    <!-- Favorites Panel -->
+    <div id="favorites-panel" class="favorites-panel">
+        <div class="favorites-header">
+            <h2>Favorites</h2>
+            <button id="close-favorites">✖</button>
+        </div>
+        <div id="favorites-list" class="favorites-list">
+            <!-- Favorite items will go here -->
+        </div>
+    </div>
+
+    <!-- History Panel -->
+    <div id="history-panel" class="favorites-panel">
+        <div class="favorites-header">
+            <h2>Search History</h2>
+            <button id="close-history" class="close-btn">✖</button>
+        </div>
+        <div id="history-list" class="favorites-list">
+            <!-- History items will go here -->
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="image-modal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modal-img">
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-notification" class="toast"></div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
